@@ -5,7 +5,7 @@ Paquetes de piezas para el juego de ajedrez **Mythic Chess**: Elfos, Orcos, No m
 **No hace falta descargar nada a mano.** El juego los baja desde su menú *Razas* y comprueba cada archivo antes de usarlo.
 
 - Están en la entrega [`razas`](../../releases/tag/razas), uno por raza y plataforma (`android` y `windows`).
-- El nombre termina con el principio de su huella SHA-256. Una versión nueva es otro archivo, y los anteriores se conservan para que sigan funcionando las versiones antiguas del juego.
+- El nombre termina con el principio de su huella SHA-256. Una versión nueva es otro archivo; los anteriores pueden retirarse cuando dejan de hacer falta.
 - Son para usarlos con Mythic Chess. No contienen programas, solo modelos, texturas y animaciones.
 
 ## Créditos
