@@ -11,5 +11,6 @@ Paquetes de piezas para el juego de ajedrez **Mythic Chess**: Elfos, Orcos, No m
 ## Créditos
 
 - Parte de los materiales procede de [Poly Haven](https://polyhaven.com) (CC0).
-- Elfos, Orcos y No muertos parten de dibujos (los de Orcos y No muertos, generados con inteligencia artificial), convertidos a 3D con [TRELLIS](https://github.com/microsoft/TRELLIS) y terminados en Blender.
+- Elfos (menos el rey) y Orcos parten de dibujos generados con inteligencia artificial, convertidos a 3D con [TRELLIS](https://github.com/microsoft/TRELLIS) y terminados en Blender.
+- No muertos y el rey elfo se hicieron en Blender; el cuerpo del rey elfo y la cara y las manos de la reina no muerta, con la extensión [MPFB](https://github.com/makehumancommunity/mpfb2).
 - Ángeles, Dragones y Faraones se hicieron en Blender.
